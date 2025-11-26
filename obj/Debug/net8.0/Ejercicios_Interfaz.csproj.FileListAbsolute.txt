@@ -1,0 +1,14 @@
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\bin\Debug\net8.0\Ejercicios_Interfaz.exe
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\bin\Debug\net8.0\Ejercicios_Interfaz.deps.json
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\bin\Debug\net8.0\Ejercicios_Interfaz.runtimeconfig.json
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\bin\Debug\net8.0\Ejercicios_Interfaz.dll
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\bin\Debug\net8.0\Ejercicios_Interfaz.pdb
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\Ejercicios_Interfaz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\Ejercicios_Interfaz.AssemblyInfoInputs.cache
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\Ejercicios_Interfaz.AssemblyInfo.cs
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\Ejercicios_Interfaz.csproj.CoreCompileInputs.cache
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\Ejercicios_Interfaz.dll
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\refint\Ejercicios_Interfaz.dll
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\Ejercicios_Interfaz.pdb
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\Ejercicios_Interfaz.genruntimeconfig.cache
+C:\Users\Niki\Documents\interfaces-Clases\Ejercicios_Interfaz\obj\Debug\net8.0\ref\Ejercicios_Interfaz.dll

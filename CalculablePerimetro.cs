@@ -1,0 +1,5 @@
+interface CalculablePerimetro
+{
+    double CalcularPerimetro();
+}
+

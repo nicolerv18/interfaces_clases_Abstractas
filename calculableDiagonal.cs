@@ -1,0 +1,4 @@
+interface CalculableAltura
+{
+    double CalcularAltura();
+}

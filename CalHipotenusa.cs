@@ -1,0 +1,4 @@
+interface CalHipotenusa
+{
+    double CalcularHipotenusa();
+}
